@@ -1,14 +1,14 @@
 {
   "titulo": "Conciliación de Comprobantes",
   "subtitulo": "Comprobantes vs Extracto Bancario",
-  "actualizado": "18/12/2026 21:44:57",
+  "actualizado": "19/12/2026 04:37:48",
   "resumen": {
     "total": 0,
     "confirmados": 0,
     "no_confirmados": 0,
     "porcentaje": 0,
     "por_cuenta": {},
-    "fecha_ultima_actualizacion": "18/12/2026 21:44"
+    "fecha_ultima_actualizacion": "19/12/2026 04:37"
   },
   "comprobantes": [],
   "cuentas": [
